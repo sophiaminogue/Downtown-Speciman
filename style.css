@@ -1,0 +1,42 @@
+*{
+    padding: 0;
+    margin:0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: Downtown-Mosiac;
+    src: url(DowntownMosiac-Regular.otf);
+}
+.row {
+    display: flex;
+    
+}
+.tile{
+    background-color: rgb(231, 226, 226);
+    width: 8vh;
+    height: 8vh;
+    border: .25vh, solid, white; 
+    flex-shrink: 0;
+    background-clip: none;
+}
+.wall{
+    display: flex;
+    flex-direction: column;
+    overflow-x: auto;
+    position:absolute;
+}
+.sign{
+    width: calc(8*6vh); 
+    height: calc(8*3vh);
+    position: absolute;
+    top:calc(8*4vh);
+    left:calc(8*3vh);
+    z-index: 1;
+    background-color: rgb(109, 20, 20);
+    border: white 1vh dashed;
+    text-align: center;
+    color: white;
+    font-family: "Downtown-Mosiac";
+    font-size: 8vh;
+    line-height: 6vh;
+}
