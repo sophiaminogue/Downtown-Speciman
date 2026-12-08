@@ -32,11 +32,21 @@
     top:calc(8*4vh);
     left:calc(8*3vh);
     z-index: 1;
-    background-color: rgb(109, 20, 20);
-    border: white 1vh dashed;
+    background-color: rgb(10, 74, 19);
+    border: rgb(141, 190, 121) 2vh solid;
     text-align: center;
     color: white;
     font-family: "Downtown-Mosiac";
     font-size: 8vh;
-    line-height: 6vh;
+    line-height: 5vh;
+}
+
+.window{
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    position:fixed;
+    object-position: center;
+    object-fit: cover;
+
 }
